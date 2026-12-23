@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Tell us about your plants</title><style>
+*{box-sizing:border-box;min-width:0}html,body{margin:0;height:100%}body{height:100dvh;display:flex;flex-direction:column;font:600 25px/1.3 "Avenir Next",Avenir,"Trebuchet MS",Verdana,sans-serif;color:#12291f;background:var(--c);transition:background .3s;overflow-wrap:anywhere}
+main{flex:1;overflow:auto;padding:22px 20px 28px}#w{max-width:720px;margin:auto}svg.pic{display:block;width:120px;height:120px;margin:0 0 12px}h1{font-size:35px;line-height:1.1;margin:0 0 12px;font-weight:800;text-wrap:balance}h2{font-size:25px;margin:26px 0 10px}p{margin:0 0 16px;font-size:22px;font-weight:500}
+button{font-family:inherit;font-weight:800;font-size:24px;color:inherit;cursor:pointer;border:0;border-radius:18px;min-height:68px;padding:10px 20px}
+.o{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(145px,1fr))}.o button{background:#fff;border:4px solid #12291f}.o button[aria-pressed=true]{background:#12291f;color:#fff}.o button[aria-pressed=true]:before{content:"✓ "}
+#mic{width:100%;min-height:104px;background:#c23a2b;color:#fff;font-size:29px;display:flex;align-items:center;justify-content:center;gap:16px;margin:6px 0 14px}#mic svg{width:42px;height:42px;flex:none}#mic.on{background:#12291f}#mic.on svg{animation:p 1s infinite alternate}@keyframes p{to{transform:scale(1.25)}}@media(prefers-reduced-motion:reduce){#mic.on svg{animation:none}}
+textarea{display:block;width:100%;min-height:150px;border:4px solid #12291f;border-radius:18px;padding:14px;font-family:inherit;font-size:25px;font-weight:600;line-height:1.35;color:#12291f;background:#fff;resize:vertical}#say{font-size:21px;margin:10px 0 0;min-height:1.4em}
+nav{background:#0e2c23;padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;gap:12px;align-items:center;justify-content:center}nav button{background:#fff;color:#12291f}#next{background:#f6c94f;flex:1;max-width:480px}#n{color:#fff;font-size:18px;white-space:nowrap}:focus-visible{outline:5px solid #f47b36;outline-offset:2px}.big{width:100%;background:#12291f;color:#fff;min-height:88px;font-size:27px;margin:0 0 14px}.lite{display:flex;align-items:center;justify-content:center;border-radius:18px;min-height:68px;padding:10px 20px;font-weight:800;font-size:24px;color:inherit;text-decoration:none;width:100%;background:#fff;border:4px solid #12291f;margin:0 0 14px}ul{font-size:22px;font-weight:600;padding-left:28px;margin:0 0 16px}li{margin:6px 0}.a{background:#fff;border-radius:16px;padding:16px;margin:0 0 12px;font-size:20px;white-space:pre-wrap}.part{font-size:19px;font-weight:700;margin:0 0 12px}.a b{display:block;margin-bottom:4px}
+</style></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="lf"><stop offset=".5" stop-color="#6fb458"/><stop offset=".5" stop-color="#4a9140"/></linearGradient>
+<linearGradient id="dk"><stop offset=".5" stop-color="#3f8a54"/><stop offset=".5" stop-color="#2c6d41"/></linearGradient>
+<linearGradient id="jug"><stop offset="0" stop-color="#e3ebe4"/><stop offset=".35" stop-color="#fbfdfa"/><stop offset="1" stop-color="#b9cabd"/></linearGradient>
+<linearGradient id="pp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffa04d"/><stop offset="1" stop-color="#f0641f"/></linearGradient>
+<g id="leaf"><path d="M0 0C-52-40-54-120 0-190C54-120 52-40 0 0Z" fill="url(#lf)"/><path d="M0 0V-172M0-40L-28-66M0-40L28-66M0-80L-32-108M0-80L32-108M0-120L-20-140M0-120L20-140" stroke="#e4f5d4" stroke-opacity=".6" stroke-width="3" fill="none"/></g>
+<g id="long"><path d="M0 0C-34-50-34-140 0-220C34-140 34-50 0 0Z" fill="url(#dk)"/><path d="M0 0V-200" stroke="#c9e8b8" stroke-opacity=".6" stroke-width="3"/></g>
+<g id="ginger"><path d="M-120 40C-140-6-92-34-62-20C-78-74-20-92-4-40C10-74 66-70 62-26C104-44 140-10 120 26C106 54 78 46 66 38C70 86 14 96 0 54C-26 84-78 74-76 44C-94 56-114 54-120 40Z" fill="#dcae74"/><path d="M-120 40C-70 40 20 34 124 6C126 14 124 20 120 26C106 54 78 46 66 38C70 86 14 96 0 54C-26 84-78 74-76 44C-94 56-114 54-120 40Z" fill="#b9854b"/><path d="M-96-10Q-84 10-92 34M-40-60Q-30-46-44-34M-30-10Q-20 16-32 48M30-54Q36-36 28-22M34-8Q46 14 34 60" stroke="#8d602e" stroke-width="4" fill="none" stroke-linecap="round"/><ellipse cx="102" cy="-2" rx="20" ry="25" fill="#f6dc8b" transform="rotate(24 102 -2)"/></g>
+<g id="papaya"><path d="M0-150C62-150 112-60 112 20C112 104 58 150 0 150C-58 150-112 104-112 20C-112-60-62-150 0-150Z" fill="#8fbf4a"/><path d="M0-138C54-138 101-54 101 20C101 96 52 139 0 139C-52 139-101 96-101 20C-101-54-54-138 0-138Z" fill="url(#pp)"/><path d="M0-62C28-62 50-14 50 26C50 72 26 96 0 96C-26 96-50 72-50 26C-50-14-28-62 0-62Z" fill="#ffc37d"/><g fill="#1d1f1a"><circle cy="-38" r="9"/><circle cx="-16" cy="-14" r="10"/><circle cx="15" cy="-12" r="10"/><circle cx="-28" cy="14" r="10"/><circle cy="10" r="11"/><circle cx="28" cy="16" r="10"/><circle cx="-24" cy="42" r="10"/><circle cx="3" cy="38" r="11"/><circle cx="28" cy="45" r="10"/><circle cx="-12" cy="68" r="10"/><circle cx="14" cy="70" r="10"/></g></g>
+<g id="vervain"><path d="M0 150C4 60-4-20 0-130M0 60C-40 20-52-30-58-84M0 40C40 0 50-50 62-100" stroke="#3f7d4a" stroke-width="6" fill="none" stroke-linecap="round"/><g fill="#a785d6"><circle cy="-136" r="10"/><circle cx="-9" cy="-116" r="10"/><circle cx="10" cy="-104" r="10"/><circle cx="-7" cy="-86" r="9"/><circle cx="-60" cy="-92" r="10"/><circle cx="-48" cy="-74" r="9"/><circle cx="-62" cy="-62" r="9"/><circle cx="64" cy="-108" r="10"/><circle cx="52" cy="-90" r="9"/><circle cx="64" cy="-76" r="9"/></g><use href="#long" transform="translate(0 130) rotate(-62) scale(.45)"/><use href="#long" transform="translate(0 120) rotate(62) scale(.45)"/></g>
+<g id="cup"><path d="M-40 0H28C28 34 14 48-6 48C-28 48-40 32-40 0Z" fill="#a8d27a"/><path d="M-46-6C-46 38-28 56-6 56C18 56 34 38 34-6M34 6C58 0 58 34 28 32" fill="none" stroke="#1f5a49" stroke-width="7" stroke-linecap="round"/><use href="#leaf" transform="translate(-6 4) rotate(-26) scale(.3)"/><use href="#leaf" transform="translate(-4 4) rotate(24) scale(.36)"/></g>
+</defs></svg><main id="m"><div id="w" aria-live="polite"></div></main><nav><button id="back">Back</button><span id="n"></span><button id="next">Next</button></nav><script>{
+const Y='#f6c94f',L='#a8d27a',P='#ffd0ae',E='#e3f1d6';
+const PL=[['Papaya','papaya'],['Ginger','ginger'],['Vervain','vervain'],['Bitter leaf','leaf'],['African basil (scent leaf)','long'],['Pineapple','leaf'],['Aloe vera','long']];
+const PARTS=[['Your plants',L],['How you make it',Y],['Keeping people safe',P],['Your garden',E],['The business',Y],['Your story and website',L]];
+const YN=['Yes','No','Not sure'];
+// part, id, question, help, type (talk | one | many), choices, picture
+const Q=[
+[1,'how','Teach us how you make Clean Up','Start from picking the plants. End with the closed bottle. Say every step in order.','talk',0,'cup'],
+[1,'time','How long is it on the fire? How long does it sit before you bottle it?','Say if there is no fire.','talk'],
+[1,'heat','Do you boil it?','','one',['Yes, I boil it','I only warm it','No heat']],
+[1,'water','How much water goes in one batch? How many bottles does it make?','','talk'],
+[1,'wkind','What water do you use?','','one',['Tap','Bottled','Filtered','Well']],
+[1,'else','What else goes in, besides the plants?','Like sugar, honey, lemon or vinegar. Say how much.','talk'],
+[1,'measure','How do you measure the plants?','','one',['With a scale','With a cup or spoon','By hand or by eye']],
+[1,'change','When do you change the recipe, and why?','','talk'],
+[1,'place','Where do you make it?','','one',['Home kitchen','Outside','Another kitchen']],
+[1,'fill','When it goes in the bottle, is it hot or cool?','','one',['Hot','Cool']],
+[1,'bottle','What kind of bottle?','','one',['Plastic','Glass']],
+[1,'clean','How do you clean the bottles and lids?','','talk'],
+[1,'store','Where do you keep the full bottles?','','one',['Fridge','Freezer','Shelf']],
+[1,'bad','How long does it stay good? How do you know when it is bad?','','talk'],
+[1,'fizz','Has a bottle ever swelled up or fizzed?','','one',YN],
+[2,'years','How many years have you made Clean Up? About how many people have used it?','','talk'],
+[2,'dose','How much do you tell people to drink, and for how many days?','','talk'],
+[2,'who','Who should not drink it?','','talk'],
+[2,'kids','Do children or pregnant women drink it?','','one',YN],
+[2,'meds','What do you tell people who take medicine or see a doctor?','','talk'],
+[2,'ill','Has anyone ever felt sick from it? What happened?','Please do not say any names.','talk'],
+[2,'change2','What do people say after they drink it? How soon?','Please do not say any names. This is for the researcher. It will not go on the website.','talk'],
+[2,'nohelp','Were there people it did not help?','A true answer makes scientists trust you.','one',YN],
+[2,'papers','How many people have doctor papers from before and after?','Only the number. No names, please.','talk'],
+[2,'ask','Could we ask those people for written permission?','','one',YN],
+[2,'now','Are people drinking bottles right now?','','one',['Yes','No']],
+[2,'pause','Will you stop giving out bottles until a safety test is done?','This protects them, and it protects you.','one',['Yes','No','Let us talk first']],
+[3,'city','What city is the garden in? How long have you grown there?','','talk',0,'leaf'],
+[3,'soil','What do you put on your soil and plants?','Like manure, fertilizer or bug spray.','talk'],
+[3,'near','What is close to your garden?','Choose all that are true.','many',['Busy road','Old painted house','Factory or car shop','It has flooded','Animals','None of these']],
+[3,'soiltest','Has your soil ever been tested?','','one',YN],
+[3,'size','How big is your garden? How much can you pick in a month?','A guess is fine.','talk'],
+[3,'growers','Do you know other growers you trust?','','one',YN],
+[3,'dry','How have you dried plants before?','Choose all that are true.','many',['In the sun','Indoors','Oven','Dryer machine','Never']],
+[3,'tea','Which plants would you make into tea first?','','talk',0,'cup'],
+[4,'came','Where did the recipe come from?','Did you create it, or did someone pass it down to you?','talk'],
+[4,'knows','Who else knows the full recipe? Does anyone else own part of this?','','talk'],
+[4,'written','Has the recipe ever been written down or put online?','','one',YN],
+[4,'share','Would you show it to a scientist who signs a promise to keep it private?','','one',['Yes','No','Let us talk first']],
+[4,'same','Can you keep the recipe exactly the same while it is tested?','','one',['Yes','No','Let us talk first']],
+[4,'publish','Can a university publish what it finds, even if it is not what we hoped?','Most universities will ask for this.','one',['Yes','No','Let us talk first']],
+[4,'have','Which of these do you have?','Choose all that are true.','many',['Registered business','Business tax number','Food handler card','Business insurance','None of these','Not sure']],
+[4,'signs','Who will sign papers and make the decisions?','','talk'],
+[4,'money','How much could you spend on testing this year?','','one',['Nothing yet','Up to $500','Up to $2,000','More than $2,000','Not sure']],
+[4,'price','What size is your bottle? What do you charge?','','talk'],
+[4,'month','About how many bottles go out in a month?','','talk'],
+[4,'meet','What days and times can you go to a meeting?','','talk'],
+[5,'name','What name should people see on the website?','Your own name, and your business name.','talk'],
+[5,'taught','Who taught you about plants?','Tell the story. Where you were, and how it started.','talk',0,'long'],
+[5,'train','What schools, farms or training did you have?','Certificates too, if you have any.','talk'],
+[5,'proud','What are you most proud of?','','talk'],
+[5,'asked','What do people ask you the most about Clean Up?','','talk'],
+[5,'contact','What phone number or email should customers use?','','talk'],
+[5,'right','Is the phone number on your bottle still right?','','one',YN],
+[5,'qr','Who made your label? Where does the square code on it go?','','talk'],
+[5,'get','How do people get a bottle from you?','Choose all that are true.','many',['They pick it up','I deliver it','I mail it']],
+[5,'photo','Can we put your photo and story on the website?','','one',['Yes','No','Let us talk first']],
+[5,'never','What must never change about Clean Up?','','talk'],
+[5,'dream','How far do you want this to go?','Choose all you want.','many',['People I know','Local shops','Online','Walmart and big stores']],
+[5,'forgot','What did we forget to ask you?','Say anything you want us to know.','talk',0,'cup']
+].map(([p,k,q,h,t,o,a])=>[k,PARTS[p][1],q,h,t,o,a,0,p]);
+const K='cleanup-talk',$=q=>document.querySelector(q),e=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));let D={},i=0,TO='';try{D=JSON.parse(localStorage[K]||'{}');i=+localStorage[K+'-at']||0}catch(_){}
+// Where to email comes from the private link Eva sends (#to=...), so it is never written in this page.
+try{const m=decodeURIComponent(location.hash).match(/^#to=([^\s@?&]+@[^\s@?&]+)$/);if(m)localStorage[K+'-to']=m[1];TO=m?m[1]:localStorage[K+'-to']||''}catch(_){}
+const save=()=>{try{localStorage[K]=JSON.stringify(D);localStorage[K+'-at']=i}catch(_){}};
+// Each extra plant gets a name screen, its own detail screen, then "Do you use another plant?"
+const more=()=>{const o=[];for(let j=0;j<30;j++){const n=(D['x'+j]||'').trim();o.push(['x'+j,L,j?'What is the next plant called?':'What is the other plant called?','Just one plant. Say its name in English or in your language.','talk',0,'leaf']);if(!n)break;o.push(['pl-x'+j,L,n.length>40?n.slice(0,40)+'…':n,'','plant',0,'long',n],['xm'+j,L,'Do you use another plant?','','one',['Yes, add one more','No, that is all']]);if(D['xm'+j]!='Yes, add one more')break}return o};
+const steps=()=>[['plants',L,'Which plants do you use in Clean Up?','Choose every one, even if it is only sometimes.','many',PL.map(p=>p[0]).concat('Another plant'),'papaya'],...PL.filter(p=>(D.plants||[]).includes(p[0])).map(p=>['pl-'+p[0],L,p[0],'','plant',0,p[1]]),...((D.plants||[]).includes('Another plant')?more():[]),...Q];
+const has=k=>{const v=D[k];return Array.isArray(v)?v.length>0:!!v};
+const pic=a=>`<svg class="pic" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="195" fill="#fff"/>${a=='leaf'||a=='long'?`<use href="#${a}" transform="translate(150 330) rotate(-22) scale(1.25)"/><use href="#${a}" transform="translate(250 330) rotate(22) scale(1.25)"/>`:`<use href="#${a}" transform="translate(200 200) scale(${{papaya:1.05,ginger:1.15,vervain:1.05}[a]||2.6})"/>`}</svg>`;
+const opts=(k,t,o)=>`<div class="o">${o.map(x=>`<button data-k="${e(k)}" data-t="${t}" aria-pressed="${t=='many'?(D[k]||[]).includes(x):D[k]==x}">${e(x)}</button>`).join('')}</div>`;
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+const talk=k=>(SR?`<button id="mic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="8.5" y="2" width="7" height="12" rx="3.5" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg><span>Tap and talk</span></button>`:'')+`<textarea id="box" data-box="${e(k)}" aria-label="Your answer" placeholder="Your words show up here">${e(D[k])}</textarea><p id="say" role="status">${SR?'':'Tap the box. Then tap the microphone on your keyboard and talk.'}</p>`;
+let rec=null,on=false,quiet=0;
+function stop(msg){on=false;const r=rec;rec=null;if(r){r.commit();try{r.stop()}catch(_){}}const b=$('#mic');if(b){b.classList.remove('on');b.lastChild.textContent=has($('#box').dataset.box)?'Tap to say more':'Tap and talk'}if($('#say')&&msg!=null)$('#say').textContent=msg}
+// A pause of about a second starts a new sentence. The gap is measured between the words we hear.
+const up=t=>t.charAt(0).toUpperCase()+t.slice(1),droid=/Android/i.test(navigator.userAgent);
+function join(a,b,gap){if(!a)return up(b);if(!b)return a;if(/[.!?,]$/.test(a))return a+' '+(/[.!?]$/.test(a)?up(b):b);return gap?a+'. '+up(b):a+' '+b}
+let heard=0;
+function listen(first){const box=$('#box'),r=new SR(),seg=[];let base=box.value.trim(),got='',done=false;rec=r;if(first)heard=0;
+r.lang=/^en/i.test(navigator.language)?navigator.language:'en-US';r.interimResults=true;r.continuous=!droid;
+r.commit=()=>{done=true};
+r.onresult=x=>{if(done)return;const t=Date.now();[...x.results].forEach((y,n)=>{const w=y[0].transcript.trim();if(!seg[n])seg[n]={w,gap:!heard||t-heard>1300};else seg[n].w=w});seg.length=x.results.length;heard=t;
+got='';let last='';for(const g of seg){if(!g.w)continue;if(last&&g.w.toLowerCase().startsWith(last.toLowerCase())){got=got.slice(0,got.length-last.length)+(got.length==last.length?up(g.w):g.w)}else got=got?join(got,g.w,g.gap):g.w;last=g.w}
+if(got){quiet=0;box.value=join(base,got,seg.find(g=>g.w).gap);D[box.dataset.box]=box.value;save();box.scrollTop=box.scrollHeight}};
+r.onerror=x=>{if(rec!=r)return;if(/not-allowed|service-not-allowed|audio-capture/.test(x.error))stop('The microphone is off. Tap the box, then use the microphone on your keyboard.');else if(x.error=='network')stop('No internet for talking. Try again, or type.')};
+r.onend=()=>{r.commit();if(rec!=r||!on)return;if(!got&&++quiet>5)return stop('I stopped listening. Tap to talk again.');setTimeout(()=>{if(on&&rec==r)try{listen()}catch(_){stop('Tap to talk again.')}},60)};
+r.start()}
+const lines=()=>{const o=[];for(const[k,,q,,t,,,full]of steps()){if(/^x(m)?\d/.test(k))continue;if(t=='plant'){const v=[D[k+'-part']?.join(', '),D[k+'-form'],D[k+'-from']?.join(', '),D[k]].filter(Boolean).join('. ');if(v||full)o.push([full||q,v||'No details yet'])}else if(has(k)){const v=[].concat(D[k]).filter(x=>x!='Another plant').join(', ');if(v)o.push([q,v])}}return o};
+const text=()=>'CLEAN UP ANSWERS\n\n'+lines().map(([q,a])=>q+'\n'+a).join('\n\n');
+const mail=()=>'mailto:'+TO+'?subject='+encodeURIComponent('Clean Up answers')+'&body='+encodeURIComponent(text().replace(/\n/g,'\r\n'));
+function lab(){$('#next').textContent=i?'Next':lines().length?'Keep going':'Start'}
+function draw(){if(on)stop();const S=steps();i=Math.max(0,Math.min(i,S.length+1));save();const w=$('#w'),end=i>S.length;$('#back').hidden=!i;$('#next').hidden=end;$('#n').textContent=i&&!end?`${i} of ${S.length}`:'';
+if(!i){document.body.style.setProperty('--c',L);w.innerHTML=pic('leaf')+'<h1>You know these plants. Tell us what you know.</h1><p>Tap a button or just talk. Your words will be written down for you.</p><p>There are 6 parts. If you do not know an answer, tap Next. You can stop and come back on this same phone.</p>'+(lines().length?'<button class="lite" id="fin">Send what I have so far</button>':'')}
+else if(end){document.body.style.setProperty('--c',Y);const l=lines();w.innerHTML=pic('cup')+`<h1>Thank you. Now send it to Eva.</h1><button class="big" id="send">Text it to Eva</button>${TO?`<a class="lite" id="mail" href="${e(mail())}">Email it to Eva</a>`:''}<button class="lite" id="copy">Copy my answers</button><p id="say" role="status">Tap the big button, choose Messages, pick Eva, then tap send.</p><h2>Now text Eva these photos</h2><ul><li>Your bottle, front and back</li><li>Each plant, with its leaves</li><li>Your garden</li><li>Where you make it</li><li>Any recipe you wrote down</li><li>Any certificates</li><li>A good photo of you</li></ul><h2>Your copy of what you said</h2>${l.map(([q,a])=>`<div class="a"><b>${e(q)}</b>${e(a)}</div>`).join('')||'<p>No answers yet. Tap Back.</p>'}<button class="lite" id="again">Go back to the first question</button>`}
+else{const[k,c,q,h,t,o,a]=S[i-1];document.body.style.setProperty('--c',c);w.innerHTML=`<p class="part">Part ${(S[i-1][8]||0)+1} of ${PARTS.length}: ${PARTS[S[i-1][8]||0][0]}</p>`+(a?pic(a):'')+`<h1>${e(q)}</h1>`+(h?`<p>${e(h)}</p>`:'')+(t=='talk'?talk(k):t=='plant'?`<h2>Which part do you use?</h2>${opts(k+'-part','many',['Leaf','Root','Fruit','Seed','Flower','Stem or bark','Gel','Whole plant'])}<h2>Fresh or dried?</h2>${opts(k+'-form','one',['Fresh','Dried','Both'])}<h2>Where do you get it?</h2>${opts(k+'-from','many',['My garden','Another grower','Store'])}<h2>How much goes in one batch? Why do you add it?</h2>${talk(k)}`:opts(k,t,o))}
+lab();$('#m').scrollTop=0}
+$('#w').addEventListener('input',x=>{if(x.target.id=='box'){if(on)stop('');D[x.target.dataset.box]=x.target.value;save();lab()}});
+$('#w').addEventListener('click',async x=>{const b=x.target.closest('button');if(!b)return;const{k,t}=b.dataset,v=b.textContent;
+if(k){if(t=='one')D[k]=D[k]==v?'':v;else{let s=(D[k]||[]).includes(v)?D[k].filter(y=>y!=v):[...(D[k]||[]),v];const no=['None of these','Never','Not sure'];s=no.includes(v)?s.filter(y=>y==v):s.filter(y=>!no.includes(y));D[k]=s}b.parentNode.querySelectorAll('button').forEach(y=>y.setAttribute('aria-pressed',t=='one'?D[k]==y.textContent:D[k].includes(y.textContent)));save();lab()}
+if(b.id=='mic'){if(on)return stop('Saved. You can fix the words, or tap Next.');on=true;quiet=0;b.classList.add('on');b.lastChild.textContent='Listening. Tap to stop';$('#say').textContent='Take your time. Say as much as you want.';try{listen(1)}catch(_){stop('Tap to talk again.')}}
+if(b.id=='again'){i=1;draw()}if(b.id=='fin'){i=999;draw()}
+if(b.id=='copy')$('#say').textContent=await copy()?'Copied. Open a text to Eva and paste it.':'Press and hold the answers below to copy them.';
+if(b.id=='send'){if(navigator.share)try{await navigator.share({text:text()});$('#say').textContent='If you picked Eva, you are done. Thank you.'}catch(z){$('#say').textContent=z.name=='AbortError'?'Not sent yet. Tap Send to try again.':'That did not open. Tap Copy instead.'}else $('#say').textContent=await copy()?'Copied. Open a text to Eva and paste it.':'Press and hold the answers below to copy them.'}});
+async function copy(){try{await navigator.clipboard.writeText(text());return true}catch(_){return false}}
+let was=0;const go=n=>{const t=Date.now();if(t-was<350)return;was=t;i+=n;draw()};$('#next').onclick=()=>go(1);$('#back').onclick=()=>go(-1);addEventListener('visibilitychange',()=>{if(document.hidden&&on)stop('')});draw()
+}</script></body></html>
